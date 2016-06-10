@@ -1,5 +1,7 @@
 #Build OpenPHT 1.6 from source on Ubuntu 14.04 (Intel NUC)
 
+By courtesy of vdimitrov (Plex Forums/OpenPHT)
+
 Backup the old version /opt/openpht and the configuration ~/.plexht
 
     sudo apt-add-repository -s ppa:team-xbmc/ppa
